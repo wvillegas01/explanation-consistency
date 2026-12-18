@@ -2,7 +2,7 @@
 
 Reproducibility package for the manuscript **Task-Specific Audit of Explanation Consistency in Large Language Models Using Repeated Queries** (PeerJ Computer Science, submission 142849).
 
-Release `v1.1.0` is the version used in the revised manuscript (first round of review). The folders `S1_prompt_benchmark` to `S8_experimental_manifest` are the package of the original submission and are kept unchanged.
+Release `v1.1.1` is the version used in the revised manuscript (first round of review); it supersedes `v1.1.0`, which preceded the final figures. The folders `S1_prompt_benchmark` to `S8_experimental_manifest` are the package of the original submission and are kept unchanged.
 
 ## Description
 
@@ -59,7 +59,7 @@ python revision_1/scripts/r1_01_tfidf_robustez.py        # lexical metrics, pair
 python revision_1/scripts/r1_02_embeddings_nli.py        # embedding metrics and NLI classification of the 2,000 explanation pairs
 python revision_1/scripts/r1_06_control_vocabulario.py   # vocabulary and length control (Supplementary Table S8)
 python revision_1/scripts/r1_09_validacion_externa.py    # external validation (Supplementary Tables S10-S11); needs the files below
-python revision_1/scripts/r1_04_figuras.py               # Figures 1-3
+python revision_1/scripts/r1_04_figuras.py               # Figures 1-5
 python revision_1/scripts/r1_05_tablas.py                # Tables 1-3 and Supplementary Tables S1-S11
 ```
 
