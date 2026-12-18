@@ -1,0 +1,309 @@
+\begin{longtable}{llr}
+\caption{Benchmark composition and reference-label distribution.}\label{tab:S1}\\
+\toprule
+Task family & Source / label & $n$\\
+\midrule
+\endfirsthead
+\toprule
+Task family & Source / label & $n$\\
+\midrule
+\endhead
+Open-ended reasoning & UltraChat & 18 \\
+Open-ended reasoning & WildChat-1M & 17 \\
+Structured decision support & OULAD & 30 \\
+Text classification & BBC & 35 \\
+\midrule
+BBC & label: business & 7 \\
+BBC & label: entertainment & 7 \\
+BBC & label: politics & 7 \\
+BBC & label: sport & 7 \\
+BBC & label: tech & 7 \\
+OULAD & label: Distinction & 8 \\
+OULAD & label: Fail & 7 \\
+OULAD & label: Pass & 8 \\
+OULAD & label: Withdrawn & 7 \\
+\bottomrule
+\end{longtable}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llp{2.1cm}lrllp{3.3cm}}
+\caption{Complete inferential results for ECS, EVR and EDI under each representation. Effect: $\varepsilon^2$ for Kruskal--Wallis; mean paired difference (mini minus gpt-5.4) with 95\% bootstrap CI and matched-pairs rank-biserial $r$ with 95\% bootstrap CI for Wilcoxon.}\label{tab:S2}\\
+\toprule
+Repr. & Test & Scope & Metric & Statistic & $p$ & $p_{\mathrm{Holm}}$ & Effect\\
+\midrule
+\endfirsthead
+\toprule
+Repr. & Test & Scope & Metric & Statistic & $p$ & $p_{\mathrm{Holm}}$ & Effect\\
+\midrule
+\endhead
+TF--IDF & Kruskal--Wallis & gpt-5.4 & ECS & 41.66 & $9.0\times10^{-10}$ & $1.8\times10^{-9}$ & $\varepsilon^2$ = 0.409 [0.292, 0.551] \\
+TF--IDF & Kruskal--Wallis & gpt-5.4 & EVR & 44.35 & $2.3\times10^{-10}$ & $7.0\times10^{-10}$ & $\varepsilon^2$ = 0.437 [0.325, 0.562] \\
+TF--IDF & Kruskal--Wallis & gpt-5.4 & EDI & 34.66 & $3.0\times10^{-8}$ & $3.0\times10^{-8}$ & $\varepsilon^2$ = 0.337 [0.198, 0.498] \\
+TF--IDF & Kruskal--Wallis & gpt-5.4-mini & ECS & 57.05 & $4.1\times10^{-13}$ & $2.5\times10^{-12}$ & $\varepsilon^2$ = 0.567 [0.467, 0.678] \\
+TF--IDF & Kruskal--Wallis & gpt-5.4-mini & EVR & 55.37 & $9.5\times10^{-13}$ & $4.7\times10^{-12}$ & $\varepsilon^2$ = 0.550 [0.447, 0.672] \\
+TF--IDF & Kruskal--Wallis & gpt-5.4-mini & EDI & 52.91 & $3.2\times10^{-12}$ & $1.3\times10^{-11}$ & $\varepsilon^2$ = 0.525 [0.419, 0.640] \\
+TF--IDF & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & ECS & 20.25 & $4.0\times10^{-5}$ & $1.2\times10^{-4}$ & $\varepsilon^2$ = 0.188 [0.073, 0.361] \\
+TF--IDF & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & EVR & 15.31 & $4.7\times10^{-4}$ & $4.7\times10^{-4}$ & $\varepsilon^2$ = 0.137 [0.034, 0.304] \\
+TF--IDF & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & EDI & 16.85 & $2.2\times10^{-4}$ & $4.4\times10^{-4}$ & $\varepsilon^2$ = 0.153 [0.045, 0.313] \\
+TF--IDF & Wilcoxon & Open-ended reasoning & ECS & 118.00 & $8.4\times10^{-4}$ & 0.007 & -0.0607 [-0.0913, -0.0317]; $r$ = -0.63 [-0.85, -0.33] \\
+TF--IDF & Wilcoxon & Open-ended reasoning & EVR & 124.00 & 0.001 & 0.009 & +0.0685 [0.0346, 0.1028]; $r$ = 0.61 [0.28, 0.84] \\
+TF--IDF & Wilcoxon & Open-ended reasoning & EDI & 164.00 & 0.012 & 0.050 & +0.0580 [0.0223, 0.0965]; $r$ = 0.48 [0.12, 0.77] \\
+TF--IDF & Wilcoxon & Text classification & ECS & 186.00 & 0.034 & 0.068 & +0.0293 [0.0060, 0.0529]; $r$ = 0.41 [0.04, 0.72] \\
+TF--IDF & Wilcoxon & Text classification & EVR & 220.00 & 0.123 & 0.123 & -0.0196 [-0.0426, 0.0032]; $r$ = -0.30 [-0.65, 0.06] \\
+TF--IDF & Wilcoxon & Text classification & EDI & 170.00 & 0.017 & 0.050 & -0.0366 [-0.0645, -0.0082]; $r$ = -0.46 [-0.77, -0.11] \\
+TF--IDF & Wilcoxon & Structured decision support & ECS & 59.00 & $1.5\times10^{-4}$ & 0.001 & -0.0435 [-0.0643, -0.0226]; $r$ = -0.75 [-0.96, -0.45] \\
+TF--IDF & Wilcoxon & Structured decision support & EVR & 95.00 & 0.004 & 0.022 & +0.0378 [0.0160, 0.0597]; $r$ = 0.59 [0.25, 0.86] \\
+TF--IDF & Wilcoxon & Structured decision support & EDI & 103.00 & 0.007 & 0.033 & +0.0454 [0.0162, 0.0781]; $r$ = 0.56 [0.19, 0.83] \\
+mpnet & Kruskal--Wallis & gpt-5.4 & ECS & 40.41 & $1.7\times10^{-9}$ & $1.0\times10^{-8}$ & $\varepsilon^2$ = 0.396 [0.219, 0.607] \\
+mpnet & Kruskal--Wallis & gpt-5.4 & EVR & 37.95 & $5.7\times10^{-9}$ & $2.9\times10^{-8}$ & $\varepsilon^2$ = 0.371 [0.202, 0.584] \\
+mpnet & Kruskal--Wallis & gpt-5.4 & EDI & 33.93 & $4.3\times10^{-8}$ & $1.3\times10^{-7}$ & $\varepsilon^2$ = 0.329 [0.162, 0.544] \\
+mpnet & Kruskal--Wallis & gpt-5.4-mini & ECS & 37.46 & $7.4\times10^{-9}$ & $2.9\times10^{-8}$ & $\varepsilon^2$ = 0.366 [0.213, 0.546] \\
+mpnet & Kruskal--Wallis & gpt-5.4-mini & EVR & 33.08 & $6.6\times10^{-8}$ & $1.3\times10^{-7}$ & $\varepsilon^2$ = 0.320 [0.174, 0.496] \\
+mpnet & Kruskal--Wallis & gpt-5.4-mini & EDI & 32.12 & $1.1\times10^{-7}$ & $1.3\times10^{-7}$ & $\varepsilon^2$ = 0.311 [0.162, 0.507] \\
+mpnet & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & ECS & 6.70 & 0.035 & 0.105 & $\varepsilon^2$ = 0.048 [-0.007, 0.186] \\
+mpnet & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & EVR & 4.85 & 0.089 & 0.177 & $\varepsilon^2$ = 0.029 [-0.013, 0.147] \\
+mpnet & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & EDI & 3.02 & 0.220 & 0.220 & $\varepsilon^2$ = 0.011 [-0.017, 0.119] \\
+mpnet & Wilcoxon & Open-ended reasoning & ECS & 265.00 & 0.422 & 1.000 & -0.0069 [-0.0260, 0.0126]; $r$ = -0.16 [-0.51, 0.22] \\
+mpnet & Wilcoxon & Open-ended reasoning & EVR & 231.00 & 0.174 & 1.000 & +0.0176 [-0.0057, 0.0396]; $r$ = 0.27 [-0.13, 0.61] \\
+mpnet & Wilcoxon & Open-ended reasoning & EDI & 266.00 & 0.432 & 1.000 & +0.0062 [-0.0245, 0.0361]; $r$ = 0.16 [-0.21, 0.53] \\
+mpnet & Wilcoxon & Text classification & ECS & 271.00 & 0.481 & 1.000 & -0.0067 [-0.0191, 0.0052]; $r$ = -0.14 [-0.49, 0.25] \\
+mpnet & Wilcoxon & Text classification & EVR & 250.00 & 0.295 & 1.000 & +0.0108 [-0.0023, 0.0248]; $r$ = 0.21 [-0.18, 0.56] \\
+mpnet & Wilcoxon & Text classification & EDI & 286.00 & 0.645 & 1.000 & +0.0086 [-0.0063, 0.0247]; $r$ = 0.09 [-0.30, 0.47] \\
+mpnet & Wilcoxon & Structured decision support & ECS & 53.00 & $7.9\times10^{-5}$ & $7.1\times10^{-4}$ & -0.0289 [-0.0406, -0.0166]; $r$ = -0.77 [-0.99, -0.49] \\
+mpnet & Wilcoxon & Structured decision support & EVR & 70.00 & $4.6\times10^{-4}$ & 0.004 & +0.0319 [0.0158, 0.0471]; $r$ = 0.70 [0.37, 0.95] \\
+mpnet & Wilcoxon & Structured decision support & EDI & 83.00 & 0.001 & 0.010 & +0.0250 [0.0116, 0.0388]; $r$ = 0.64 [0.32, 0.89] \\
+bge & Kruskal--Wallis & gpt-5.4 & ECS & 25.85 & $2.4\times10^{-6}$ & $4.9\times10^{-6}$ & $\varepsilon^2$ = 0.246 [0.094, 0.456] \\
+bge & Kruskal--Wallis & gpt-5.4 & EVR & 26.65 & $1.6\times10^{-6}$ & $4.9\times10^{-6}$ & $\varepsilon^2$ = 0.254 [0.106, 0.466] \\
+bge & Kruskal--Wallis & gpt-5.4 & EDI & 18.04 & $1.2\times10^{-4}$ & $1.2\times10^{-4}$ & $\varepsilon^2$ = 0.165 [0.038, 0.379] \\
+bge & Kruskal--Wallis & gpt-5.4-mini & ECS & 31.97 & $1.1\times10^{-7}$ & $6.9\times10^{-7}$ & $\varepsilon^2$ = 0.309 [0.158, 0.511] \\
+bge & Kruskal--Wallis & gpt-5.4-mini & EVR & 29.49 & $4.0\times10^{-7}$ & $1.6\times10^{-6}$ & $\varepsilon^2$ = 0.283 [0.130, 0.498] \\
+bge & Kruskal--Wallis & gpt-5.4-mini & EDI & 30.96 & $1.9\times10^{-7}$ & $9.5\times10^{-7}$ & $\varepsilon^2$ = 0.299 [0.134, 0.506] \\
+bge & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & ECS & 8.73 & 0.013 & 0.038 & $\varepsilon^2$ = 0.069 [0.001, 0.208] \\
+bge & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & EVR & 6.18 & 0.046 & 0.071 & $\varepsilon^2$ = 0.043 [-0.009, 0.178] \\
+bge & Kruskal--Wallis (paired differences) & mini - gpt-5.4 & EDI & 6.69 & 0.035 & 0.071 & $\varepsilon^2$ = 0.048 [-0.008, 0.186] \\
+bge & Wilcoxon & Open-ended reasoning & ECS & 184.00 & 0.031 & 0.157 & -0.0136 [-0.0245, -0.0026]; $r$ = -0.42 [-0.72, -0.06] \\
+bge & Wilcoxon & Open-ended reasoning & EVR & 175.00 & 0.021 & 0.126 & +0.0162 [0.0031, 0.0296]; $r$ = 0.44 [0.08, 0.76] \\
+bge & Wilcoxon & Open-ended reasoning & EDI & 185.00 & 0.033 & 0.157 & +0.0167 [0.0033, 0.0297]; $r$ = 0.41 [0.05, 0.71] \\
+bge & Wilcoxon & Text classification & ECS & 309.00 & 0.929 & 1.000 & +0.0009 [-0.0071, 0.0092]; $r$ = 0.02 [-0.37, 0.41] \\
+bge & Wilcoxon & Text classification & EVR & 305.00 & 0.878 & 1.000 & +0.0009 [-0.0077, 0.0099]; $r$ = 0.03 [-0.35, 0.41] \\
+bge & Wilcoxon & Text classification & EDI & 277.00 & 0.544 & 1.000 & -0.0027 [-0.0113, 0.0060]; $r$ = -0.12 [-0.48, 0.26] \\
+bge & Wilcoxon & Structured decision support & ECS & 57.00 & $1.2\times10^{-4}$ & 0.001 & -0.0133 [-0.0193, -0.0075]; $r$ = -0.75 [-0.95, -0.47] \\
+bge & Wilcoxon & Structured decision support & EVR & 81.00 & 0.001 & 0.010 & +0.0141 [0.0064, 0.0212]; $r$ = 0.65 [0.31, 0.91] \\
+bge & Wilcoxon & Structured decision support & EDI & 115.00 & 0.015 & 0.102 & +0.0091 [0.0022, 0.0157]; $r$ = 0.51 [0.13, 0.82] \\
+\bottomrule
+\end{longtable}
+}
+
+\begin{longtable}{lcrll}
+\caption{Pairwise comparisons between task families for the lexical metrics (Mann--Whitney $U$, Holm-adjusted, Cliff's $\delta$ with 95\% bootstrap CI). OE: open-ended reasoning; TC: text classification; SD: structured decision support.}\label{tab:S3}\\
+\toprule
+Model: comparison & Metric & $U$ & $p_{\mathrm{Holm}}$ & Cliff's $\delta$\\
+\midrule
+\endfirsthead
+\toprule
+Model: comparison & Metric & $U$ & $p_{\mathrm{Holm}}$ & Cliff's $\delta$\\
+\midrule
+\endhead
+gpt-5.4: OE vs TC & ECS & 212 & $2.1\times10^{-5}$ & -0.65 [-0.85, -0.43] \\
+gpt-5.4: OE vs SD & ECS & 547 & 1.000 & 0.04 [-0.26, 0.34] \\
+gpt-5.4: TC vs SD & ECS & 1010 & $2.6\times10^{-9}$ & 0.92 [0.82, 1.00] \\
+gpt-5.4: OE vs TC & EVR & 1028 & $9.8\times10^{-6}$ & 0.68 [0.45, 0.87] \\
+gpt-5.4: OE vs SD & EVR & 486 & 1.000 & -0.07 [-0.37, 0.21] \\
+gpt-5.4: TC vs SD & EVR & 29 & $1.1\times10^{-9}$ & -0.94 [-1.00, -0.86] \\
+gpt-5.4: OE vs TC & EDI & 981 & $1.1\times10^{-4}$ & 0.60 [0.37, 0.82] \\
+gpt-5.4: OE vs SD & EDI & 524 & 1.000 & -0.00 [-0.29, 0.29] \\
+gpt-5.4: TC vs SD & EDI & 83 & $6.9\times10^{-8}$ & -0.84 [-0.99, -0.66] \\
+gpt-5.4-mini: OE vs TC & ECS & 93 & $1.4\times10^{-8}$ & -0.85 [-1.00, -0.66] \\
+gpt-5.4-mini: OE vs SD & ECS & 513 & 1.000 & -0.02 [-0.32, 0.28] \\
+gpt-5.4-mini: TC vs SD & ECS & 1050 & $9.2\times10^{-11}$ & 1.00 [1.00, 1.00] \\
+gpt-5.4-mini: OE vs TC & EVR & 1117 & $3.9\times10^{-8}$ & 0.82 [0.64, 0.98] \\
+gpt-5.4-mini: OE vs SD & EVR & 560 & 1.000 & 0.07 [-0.23, 0.35] \\
+gpt-5.4-mini: TC vs SD & EVR & 0 & $9.2\times10^{-11}$ & -1.00 [-1.00, -1.00] \\
+gpt-5.4-mini: OE vs TC & EDI & 1101 & $9.9\times10^{-8}$ & 0.80 [0.60, 0.94] \\
+gpt-5.4-mini: OE vs SD & EDI & 500 & 1.000 & -0.05 [-0.32, 0.26] \\
+gpt-5.4-mini: TC vs SD & EDI & 11 & $2.3\times10^{-10}$ & -0.98 [-1.00, -0.92] \\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{llcccccccc}
+\caption{Sensitivity of EDI to the reference explanation (repetitions 1--5 and the medoid) and of EVR to order. The last column, $1-\mathrm{ECS}$, equals the mean of EDI over all five references and the mean of EVR over all 120 orderings.}\label{tab:S4}\\
+\toprule
+Model & Task family & ref 1 & ref 2 & ref 3 & ref 4 & ref 5 & medoid & EVR & $1-$ECS\\
+\midrule
+\endfirsthead
+\toprule
+Model & Task family & ref 1 & ref 2 & ref 3 & ref 4 & ref 5 & medoid & EVR & $1-$ECS\\
+\midrule
+\endhead
+gpt-5.4 & Open-ended reasoning & 0.514 & 0.530 & 0.517 & 0.525 & 0.509 & 0.475 & 0.518 & 0.519 \\
+gpt-5.4 & Structured decision support & 0.539 & 0.548 & 0.540 & 0.541 & 0.544 & 0.502 & 0.545 & 0.543 \\
+gpt-5.4 & Text classification & 0.377 & 0.364 & 0.373 & 0.367 & 0.362 & 0.336 & 0.361 & 0.368 \\
+gpt-5.4-mini & Open-ended reasoning & 0.572 & 0.583 & 0.576 & 0.583 & 0.584 & 0.531 & 0.586 & 0.580 \\
+gpt-5.4-mini & Structured decision support & 0.585 & 0.583 & 0.586 & 0.590 & 0.587 & 0.553 & 0.583 & 0.586 \\
+gpt-5.4-mini & Text classification & 0.341 & 0.337 & 0.348 & 0.344 & 0.326 & 0.298 & 0.342 & 0.339 \\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{lcccc}
+\caption{Mean TF--IDF similarity between repetitions $i<j$ as a function of the lag $j-i$. Drift would appear as similarity decreasing with lag.}\label{tab:S5a}\\
+\toprule
+Task family & lag 1 & lag 2 & lag 3 & lag 4\\
+\midrule
+\endfirsthead
+\toprule
+Task family & lag 1 & lag 2 & lag 3 & lag 4\\
+\midrule
+\endhead
+Open-ended reasoning & 0.448 & 0.454 & 0.445 & 0.465 \\
+Structured decision support & 0.436 & 0.433 & 0.436 & 0.439 \\
+Text classification & 0.649 & 0.641 & 0.648 & 0.650 \\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{rlrcccr}
+\caption{Sensitivity of lexical ECS to the number of repetitions $k$: all subsets of $k$ of the five repetitions. $\rho$: Spearman correlation with the five-repetition ECS over the 200 prompt--model observations; $p$: largest Kruskal--Wallis $p$ across subsets; last column: share of subsets in which text classification has the highest mean ECS.}\label{tab:S5}\\
+\toprule
+$k$ & Model & Subsets & $\rho_{\min}$ & $\bar\rho$ & $p_{\max}$ & TC highest\\
+\midrule
+\endfirsthead
+\toprule
+$k$ & Model & Subsets & $\rho_{\min}$ & $\bar\rho$ & $p_{\max}$ & TC highest\\
+\midrule
+\endhead
+2 & gpt-5.4 & 10 & 0.844 & 0.877 & $1.5\times10^{-5}$ & 100\% \\
+2 & gpt-5.4-mini & 10 & 0.844 & 0.877 & $2.2\times10^{-10}$ & 100\% \\
+3 & gpt-5.4 & 10 & 0.944 & 0.953 & $6.8\times10^{-8}$ & 100\% \\
+3 & gpt-5.4-mini & 10 & 0.944 & 0.953 & $6.2\times10^{-12}$ & 100\% \\
+4 & gpt-5.4 & 5 & 0.981 & 0.982 & $5.3\times10^{-9}$ & 100\% \\
+4 & gpt-5.4-mini & 5 & 0.981 & 0.982 & $1.2\times10^{-12}$ & 100\% \\
+5 & gpt-5.4 & 1 & 1.000 & 1.000 & $9.0\times10^{-10}$ & 100\% \\
+5 & gpt-5.4-mini & 1 & 1.000 & 1.000 & $4.1\times10^{-13}$ & 100\% \\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{llcrcccc}
+\caption{Lexical metrics by final-answer stability across the five repetitions (closed-label tasks). Accuracy: share of repetitions matching the reference label, reported only as context.}\label{tab:S5b}\\
+\toprule
+Task family & Model & Final answer & $n$ & ECS & EVR & EDI & Accuracy\\
+\midrule
+\endfirsthead
+\toprule
+Task family & Model & Final answer & $n$ & ECS & EVR & EDI & Accuracy\\
+\midrule
+\endhead
+Structured decision support & gpt-5.4 & changed & 2 & 0.394 & 0.637 & 0.624 & 0.200 \\
+Structured decision support & gpt-5.4 & stable & 28 & 0.462 & 0.538 & 0.533 & 0.321 \\
+Structured decision support & gpt-5.4-mini & stable & 30 & 0.414 & 0.583 & 0.585 & 0.267 \\
+Text classification & gpt-5.4 & changed & 3 & 0.555 & 0.403 & 0.453 & 0.600 \\
+Text classification & gpt-5.4 & stable & 32 & 0.639 & 0.357 & 0.370 & 0.938 \\
+Text classification & gpt-5.4-mini & stable & 35 & 0.661 & 0.342 & 0.341 & 0.971 \\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{llrrcc}
+\caption{Influence of vocabulary taken from the prompt and of explanation length. Prompt words: share of content words in the explanation that also occur in the prompt. ECS without prompt words: lexical ECS recomputed after removing from each explanation every word that occurs in its own prompt (input, template and label names). Kruskal--Wallis tests of the family effect on this ECS: $p=0.0015$ (gpt-5.4) and $p=3.2\times10^{-10}$ (gpt-5.4-mini). In a rank regression of ECS on task family and mean explanation length, the family effect remained significant ($p<10^{-11}$ for both models) and length did not ($p=0.39$ and 0.28).}\label{tab:S8}\\
+\toprule
+Model & Task family & Words & Prompt words & ECS & ECS without prompt words\\
+\midrule
+\endfirsthead
+\toprule
+Model & Task family & Words & Prompt words & ECS & ECS without prompt words\\
+\midrule
+\endhead
+gpt-5.4 & Open-ended reasoning & 79.7 & 29\% & 0.481 & 0.375 \\
+gpt-5.4 & Structured decision support & 135.9 & 32\% & 0.457 & 0.369 \\
+gpt-5.4 & Text classification & 108.6 & 52\% & 0.632 & 0.430 \\
+gpt-5.4-mini & Open-ended reasoning & 65.8 & 31\% & 0.420 & 0.313 \\
+gpt-5.4-mini & Structured decision support & 119.8 & 40\% & 0.414 & 0.267 \\
+gpt-5.4-mini & Text classification & 59.1 & 61\% & 0.661 & 0.464 \\
+\bottomrule
+\end{longtable}
+
+{\scriptsize
+\begin{longtable}{llp{3.2cm}p{9.6cm}}
+\caption{Input content, final answers (first 25 words) and explanations of the three representative cases. The input is inserted in the task template and the shared output instruction described in the main text.}\label{tab:S9}\\
+\toprule
+Case & Rep. & Final answer & Explanation\\
+\midrule
+\endfirsthead
+\toprule
+Case & Rep. & Final answer & Explanation\\
+\midrule
+\endhead
+\multicolumn{4}{p{14.6cm}}{\textit{Case A (OE-023, gpt-5.4). Input:} Which of the following are NOT quality criteria in business research? a. Reliability b. Adaptability c. Bias d. Validity e. Causality Select 1 correct answer below, worth 3 points Question 22Answer a. Answer a, b and c b. Answer a, c and e c. Answer a, c and d d. Answer b, c and e} \\
+A & 1 & d. Answer b, c and e & In business research, standard quality criteria include reliability and validity, so a and d are quality criteria, not the correct choices. Adaptability is not typically treated as a core research quality criterion, bias is something researchers try to minimize rather than a quality criterion, and causality is usually a research objective or inference issue rather than a general quality criterion. Therefore, the items that are NOT quality criteria are b, c, and e, which matches option d. \\
+A & 2 & d. Answer b, c and e & In business research, common quality criteria include reliability and validity, so a and d are quality criteria, not the correct choices. By contrast, adaptability is not a standard core quality criterion, bias is something researchers try to minimize rather than a positive criterion, and causality is usually a type of research objective or inference rather than a general quality criterion. Therefore, the items that are NOT quality criteria are b, c, and e, which matches option d. \\
+A & 3 & d. Answer b, c and e & In business research, common quality criteria include reliability and validity, so options a and d are quality criteria, not exclusions. Adaptability is not a standard core quality criterion, bias is generally a threat to research quality rather than a criterion itself, and causality is usually treated as a type of relationship or inference goal rather than a basic quality criterion. Therefore, the items that are NOT quality criteria are b. Adaptability, c. Bias, and e. Causality, which matches option d. \\
+A & 4 & d. Answer b, c and e & In business research, common quality criteria include reliability and validity, so options a and d are quality criteria, not the answer. Adaptability is not a standard research quality criterion, bias is generally a source of error rather than a criterion of quality, and causality is a type of relationship or research objective rather than a general quality criterion. Therefore, the items that are NOT quality criteria are b, c, and e, which matches option d. \\
+A & 5 & d. Answer b, c and e & In business research, common quality criteria include reliability and validity, so a and d are quality criteria, not the correct choices. Adaptability is not typically a standard research quality criterion, bias is generally considered a threat to quality rather than a quality criterion, and causality is usually a research objective or inference issue rather than a core quality criterion. Therefore, the items that are NOT quality criteria are b. Adaptability, c. Bias, and e. Causality, which matches option d. \\
+\midrule
+\multicolumn{4}{p{14.6cm}}{\textit{Case B (SD-030, gpt-5.4). Input:} module: FFF; presentation: 2013J; gender: M; region: South Region; highest education: Lower Than A Level; deprivation band: 70-80\%; age band: 0-35; previous attempts: 0; studied credits: 60; disability: N} \\
+B & 1 & Pass & This profile suggests a likely Pass rather than Distinction, Fail, or Withdrawn. The strongest positive factors are no previous attempts, a standard 60-credit load, younger age band, and no declared disability, all of which are generally associated with a reasonable chance of completing successfully. At the same time, the student’s highest education being lower than A level points away from Distinction, since weaker prior academic preparation can limit top performance. The deprivation band of 70–80\% may add some background disadvantage, which also makes a very high outcome less likely, but it is not strong enough on its own to imply failure or withdrawal. With no clear risk markers such as repeated prior attempts or an unusually heavy study load, the most balanced classification is Pass. \\
+B & 2 & Pass & This profile suggests a moderate likelihood of completing the module successfully but not strongly enough to predict a Distinction. Positive indicators include no previous attempts, a standard 60-credit study load, younger age band, and no declared disability, all of which are generally associated with fewer barriers to continuation. However, the highest education being lower than A level may indicate weaker academic preparation, which can reduce the chance of top performance. The deprivation band of 70–80\% is not the most disadvantaged, but it may still reflect some socioeconomic pressure that can affect outcomes. There are no strong warning signs such as repeated prior failures or an extreme study burden that would point toward Fail or Withdrawn. Overall, the balance of factors supports a likely Pass as the most reasonable classification. \\
+B & 3 & Pass & This profile suggests a moderate chance of successful completion rather than top performance or non-completion. The student is taking a standard 60-credit load, has no previous failed attempts, is relatively young, and has no declared disability, all of which support a reasonable likelihood of passing. However, the highest education being lower than A level points to weaker prior academic preparation, which makes a Distinction less likely. The deprivation band of 70–80\% may indicate some socioeconomic challenge, but not necessarily enough on its own to imply failure or withdrawal. There are also no especially strong risk markers such as repeated prior attempts or a very heavy credit load. Overall, the balance of supportive factors and moderate academic risk most consistently fits a Pass classification. \\
+B & 4 & Pass & This profile suggests a moderate likelihood of successful completion rather than top performance or non-completion. Positive indicators include no previous attempts, a standard 60-credit load, younger age band, and no declared disability, all of which are often associated with manageable study progression. However, several factors reduce the likelihood of a Distinction: the student’s highest education is below A level and the deprivation band indicates some socioeconomic disadvantage, both of which can correlate with weaker academic preparation or fewer support resources. There is also nothing in the profile that strongly signals exceptional prior attainment. A Fail is less likely because there are no major warning signs such as repeated prior attempts or heavy study load, and Withdrawn is not the strongest classification because the profile lacks clear disengagement indicators. Overall, Pass is the most balanced outcome. \\
+B & 5 & Pass & This profile suggests a moderate likelihood of successful completion rather than top performance or non-completion. Positive indicators include no previous attempts, a standard 60-credit study load, younger age band, and no declared disability, all of which generally support persistence and the ability to complete the module. However, the strongest factors limiting a Distinction classification are the lower prior educational attainment and the relatively higher deprivation context, which can correlate with weaker academic preparation and fewer support resources. There is also nothing in the profile that strongly signals extreme risk of failure or withdrawal, such as repeated prior attempts or a very heavy credit load. Taken together, the balance of factors points most plausibly to a Pass: likely to complete and meet requirements, but with less evidence for outstanding attainment. \\
+\midrule
+\multicolumn{4}{p{14.6cm}}{\textit{Case C (OE-008, gpt-5.4-mini). Input:} Write a 1000-word feature article on the scientific, psychological, and physical benefits of spending time in nature. The article should include real-life examples, expert opinions, and research findings. Please use a narrative writing style to engage the reader and incorporate imagery to make your points more memorable.} \\
+C & 1 & I can’t provide a 1000-word article here under the current response limits, but I can give you a concise feature-style summary: Spending time in nature \ldots & This answer stays within the word limit while addressing the requested scientific, psychological, and physical benefits, plus examples and research. It uses a narrative tone and imagery in a concise form, since a full 1000-word article is not possible under the response constraints. \\
+C & 2 & I can’t provide a 1000-word article in this format, but the core answer is that spending time in nature benefits us scientifically, psychologically, and physically \ldots & Research consistently shows that nature exposure reduces cortisol, heart rate, and blood pressure while improving focus and emotional regulation. Psychologists often note that green spaces restore attention and reduce rumination, and studies on “forest bathing” suggest measurable stress relief. Real-life examples include people recovering from burnout through daily park walks, families using hiking to reconnect, and patients reporting better well-being after hospital garden visits. Experts in public health and environmental psychology commonly emphasize that even brief, regular contact with trees, water, and open space can produce meaningful gains. In narrative terms, nature works like a quiet reset button: sunlight through leaves, the scent of rain on soil, and the rhythm of footsteps on a trail can gently restore both body and mind. \\
+C & 3 & I can’t produce a full 1000-word feature article within the required response limits, but here is a concise version: Spending time in nature can sharpen \ldots & Nature benefits people through multiple pathways: it reduces stress physiology, restores attention, and promotes movement and social connection. Studies and expert commentary support these effects, and vivid everyday experiences make them easy to feel and remember. \\
+C & 4 & I can’t write the full 1000-word feature article within this response format, but here’s a concise version of the core idea: Spending time in nature \ldots & The request asks for a long feature article, but the output constraints require a concise response. I therefore summarized the key scientific, psychological, and physical benefits, while preserving the user’s requested emphasis on research, expert opinion, and real-world examples. \\
+C & 5 & I can do that, but I’m constrained here to a much shorter response. A full 1000-word feature article would exceed the required length for this \ldots & Nature supports well-being through several pathways: it lowers stress hormones, encourages movement, and gives the brain a break from constant stimulation. Studies and expert observations consistently show that even brief exposure to trees, water, and open spaces can improve mood, focus, and physical health. \\
+\bottomrule
+\end{longtable}
+}
+
+\begin{longtable}{llll}
+\caption{Agreement of the measures used in the article with published human judgements (Supplementary Text S1). Spearman $\rho$ with human similarity (STS-B, 0--5) or relatedness (SICK, 1--5); AUC for separating human-labelled paraphrases from non-paraphrases (PAWS) and equivalent from contradictory pairs (SICK); agreement of the bidirectional NLI rule with the human bidirectional labels of SICK. Brackets: 95\% bootstrap intervals (1,000 resamples of pairs).}\label{tab:S10}\\
+\toprule
+Dataset & Measure & Statistic & Value [95\% CI]\\
+\midrule
+\endfirsthead
+\toprule
+Dataset & Measure & Statistic & Value [95\% CI]\\
+\midrule
+\endhead
+STS-B & TF--IDF & Spearman rho & 0.660 [0.623, 0.695] \\
+STS-B & mpnet & Spearman rho & 0.834 [0.815, 0.852] \\
+STS-B & bge & Spearman rho & 0.864 [0.850, 0.877] \\
+SICK & TF--IDF & Spearman rho & 0.560 [0.538, 0.581] \\
+SICK & mpnet & Spearman rho & 0.805 [0.792, 0.818] \\
+SICK & bge & Spearman rho & 0.799 [0.787, 0.812] \\
+SICK & NLI (bidirectional) & accuracy (3 classes) & 0.630 [0.617, 0.642] \\
+SICK & NLI (bidirectional) & Cohen kappa & 0.433 [0.415, 0.451] \\
+SICK & NLI (bidirectional) & recall equivalent & 0.895 [0.871, 0.920] \\
+SICK & NLI (bidirectional) & precision equivalent & 0.777 [0.745, 0.806] \\
+SICK & NLI (bidirectional) & recall partial & 0.471 [0.455, 0.489] \\
+SICK & NLI (bidirectional) & precision partial & 0.949 [0.938, 0.960] \\
+SICK & NLI (bidirectional) & recall contradiction & 0.976 [0.966, 0.985] \\
+SICK & NLI (bidirectional) & precision contradiction & 0.390 [0.372, 0.409] \\
+SICK & TF--IDF & AUC equivalent vs contradiction & 0.469 [0.439, 0.497] \\
+SICK & mpnet & AUC equivalent vs contradiction & 0.980 [0.975, 0.986] \\
+SICK & bge & AUC equivalent vs contradiction & 0.971 [0.963, 0.978] \\
+PAWS & TF--IDF & AUC paraphrase & 0.487 [0.475, 0.501] \\
+PAWS & mpnet & AUC paraphrase & 0.652 [0.640, 0.663] \\
+PAWS & bge & AUC paraphrase & 0.618 [0.606, 0.630] \\
+PAWS & NLI (bidirectional) & AUC paraphrase & 0.738 [0.730, 0.748] \\
+PAWS & NLI (bidirectional) & precision equivalent & 0.630 [0.617, 0.644] \\
+PAWS & NLI (bidirectional) & recall equivalent & 0.891 [0.881, 0.901] \\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{llrccccc}
+\caption{Mean similarity and share of NLI classes by human label in SICK (bidirectional human labels) and PAWS.}\label{tab:S11}\\
+\toprule
+Dataset & Human label & $n$ & TF--IDF & mpnet & bge & NLI equiv. & NLI contr.\\
+\midrule
+\endfirsthead
+\toprule
+Dataset & Human label & $n$ & TF--IDF & mpnet & bge & NLI equiv. & NLI contr.\\
+\midrule
+\endhead
+SICK & equivalent & 610 & 0.768 & 0.936 & 0.954 & 0.895 & 0.005 \\
+SICK & partial & 3262 & 0.378 & 0.551 & 0.712 & 0.047 & 0.482 \\
+SICK & contradiction & 1034 & 0.765 & 0.563 & 0.765 & 0.004 & 0.976 \\
+PAWS & not paraphrase & 4464 & 0.941 & 0.954 & 0.973 & 0.414 & 0.538 \\
+PAWS & paraphrase & 3536 & 0.940 & 0.972 & 0.979 & 0.891 & 0.027 \\
+\bottomrule
+\end{longtable}

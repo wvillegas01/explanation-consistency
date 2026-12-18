@@ -1,0 +1,6 @@
+,expl_words_mean,expl_words_mean,expl_types_mean,expl_types_mean
+,mean,std,mean,std
+task_family,,,,
+open_ended_reasoning,72.7,16.3,60.2,12.7
+structured_decision_support,127.8,8.7,96.9,7.0
+text_classification,83.9,26.1,67.8,18.7

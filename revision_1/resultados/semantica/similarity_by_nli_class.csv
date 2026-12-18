@@ -1,0 +1,7 @@
+,sim_tfidf,sim_tfidf,sim_mpnet,sim_mpnet,sim_bge,sim_bge
+,mean,count,mean,count,mean,count
+nli_class,,,,,,
+contradiction,0.4593,14,0.7541,14,0.8697,14
+equivalent,0.5203,769,0.9054,769,0.9303,769
+neutral,0.482,565,0.8493,565,0.8963,565
+one-way entailment,0.5372,652,0.8841,652,0.9192,652

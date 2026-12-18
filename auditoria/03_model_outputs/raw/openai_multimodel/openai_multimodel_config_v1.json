@@ -1,0 +1,20 @@
+{
+  "models": [
+    {
+      "model_slot": "gpt54",
+      "provider": "openai",
+      "model_id": "gpt-5.4",
+      "api_key_env": "OPENAI_API_KEY",
+      "enabled": true,
+      "rationale": "More capable and more expensive OpenAI frontier model variant."
+    },
+    {
+      "model_slot": "gpt54mini",
+      "provider": "openai",
+      "model_id": "gpt-5.4-mini",
+      "api_key_env": "OPENAI_API_KEY",
+      "enabled": true,
+      "rationale": "Lower-cost, lower-latency OpenAI model variant."
+    }
+  ]
+}

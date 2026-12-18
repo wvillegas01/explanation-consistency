@@ -1,0 +1,7 @@
+model_id,task_family,contradiction,equivalent,neutral,one-way entailment
+gpt-5.4,open_ended_reasoning,0.02,0.1857,0.4229,0.3714
+gpt-5.4,structured_decision_support,0.0,0.7,0.0667,0.2333
+gpt-5.4,text_classification,0.0057,0.4657,0.1571,0.3714
+gpt-5.4-mini,open_ended_reasoning,0.0143,0.1257,0.5314,0.3286
+gpt-5.4-mini,structured_decision_support,0.0,0.7133,0.06,0.2267
+gpt-5.4-mini,text_classification,0.0,0.2086,0.3943,0.3971

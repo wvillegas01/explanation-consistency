@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\caption{Inferential results for ECS under the three representations. Upper block: Kruskal--Wallis tests, reported as $\varepsilon^2$ [95\% bootstrap CI]; Holm-adjusted $p$. Lower block: Wilcoxon signed-rank tests on the 35, 35 and 30 prompt-level paired differences, reported as mean difference; matched-pairs rank-biserial $r$; Holm-adjusted $p$.}
+\label{tab:inference}
+\scriptsize
+\begin{tabular}{p{4.1cm}ccc}
+\toprule
+Comparison & TF--IDF & all-mpnet-base-v2 & bge-base-en-v1.5 \\
+\midrule
+Task family, gpt-5.4 & 0.41 [0.29, 0.55]; $1.8\times10^{-9}$ & 0.40 [0.22, 0.61]; $1.0\times10^{-8}$ & 0.25 [0.09, 0.46]; $4.9\times10^{-6}$ \\
+Task family, gpt-5.4-mini & 0.57 [0.47, 0.68]; $2.5\times10^{-12}$ & 0.37 [0.21, 0.55]; $2.9\times10^{-8}$ & 0.31 [0.16, 0.51]; $6.9\times10^{-7}$ \\
+Model $\times$ task (paired differences) & 0.19 [0.07, 0.36]; $1.2\times10^{-4}$ & 0.05 [-0.01, 0.19]; 0.105 & 0.07 [0.00, 0.21]; 0.038 \\
+\midrule
+mini $-$ gpt-5.4, open-ended reasoning & -0.061; -0.63; 0.007 & -0.007; -0.16; 1.000 & -0.014; -0.42; 0.157 \\
+mini $-$ gpt-5.4, text classification & +0.029; 0.41; 0.068 & -0.007; -0.14; 1.000 & +0.001; 0.02; 1.000 \\
+mini $-$ gpt-5.4, structured decision support & -0.043; -0.75; 0.001 & -0.029; -0.77; $7.1\times10^{-4}$ & -0.013; -0.75; 0.001 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\noindent\footnotesize Kruskal--Wallis tests use one observation per prompt (100 per model), so no prompt contributes twice to a test. Holm adjustment is applied within each block of tests and representation; the corresponding results for EVR and EDI are given in Supplementary Table S2.
+\end{table}

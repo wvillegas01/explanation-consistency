@@ -1,0 +1,15 @@
+\begin{table}[ht]
+\centering
+\caption{Representative prompt--model observations selected automatically from the lexical metric distribution. NLI: number of the ten explanation pairs classified as equivalent / partially related (neutral or one-way entailment) / contradictory. Excerpts of the repeated outputs are given in the text and in full, with their inputs, in Supplementary Table S9.}
+\label{tab:cases}
+\small
+\begin{tabular}{llp{3.6cm}ccc}
+\toprule
+Case & Prompt, model & Selection rule & ECS TF--IDF & ECS mpnet & NLI \\
+\midrule
+A & OE-023, gpt-5.4 & Highest lexical ECS & 0.896 & 0.981 & 7/3/0 \\
+B & SD-030, gpt-5.4 & Closest to the multivariate centre & 0.500 & 0.897 & 10/0/0 \\
+C & OE-008, gpt-5.4-mini & Lowest lexical ECS & 0.126 & 0.601 & 0/10/0 \\
+\bottomrule
+\end{tabular}
+\end{table}

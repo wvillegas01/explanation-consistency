@@ -1,0 +1,3 @@
+model_id,calls,input_tokens_est,output_tokens_budget,input_price_per_m,output_price_per_m,estimated_input_cost_usd,estimated_output_cost_usd,estimated_total_cost_usd
+gpt-5.4,500,160505,350000,1.25,10.0,0.20063125,3.5,3.70063125
+gpt-5.4-mini,500,160505,350000,0.25,2.0,0.04012625,0.7,0.74012625

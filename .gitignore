@@ -19,6 +19,13 @@ env/
 *.key
 *.pem
 
+# External benchmarks and model caches (not redistributed)
+revision_1/datos_externos/*
+!revision_1/datos_externos/SHA256SUMS.txt
+revision_1/resultados/validacion_externa/cache/
+revision_1/resultados/validacion_externa/pairs_*.csv
+revision_1/trabajo/
+
 # Large temporary outputs
 *.tmp
 *.bak

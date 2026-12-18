@@ -1,0 +1,23 @@
+\begin{table}[ht]
+\centering
+\caption{Explanation consistency by task family and model under the lexical (TF--IDF) metrics and the semantic checks. Values are means over prompts ($n=35$, 35 and 30 per model).}
+\label{tab:profiles}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{p{2.2cm}lccccccc}
+\toprule
+ & & \multicolumn{3}{c}{TF--IDF (lexical)} & \multicolumn{2}{c}{ECS, embeddings} & \multicolumn{2}{c}{NLI, share of pairs} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Task family & Model & ECS & EVR & EDI & mpnet & bge & Equivalent & Contradiction \\
+\midrule
+Open-ended reasoning & gpt-5.4 & 0.481 & 0.518 & 0.514 & 0.830 & 0.895 & 0.186 & 0.020 \\
+ & gpt-5.4-mini & 0.420 & 0.586 & 0.572 & 0.823 & 0.881 & 0.126 & 0.014 \\
+\midrule
+Text classification & gpt-5.4 & 0.632 & 0.361 & 0.377 & 0.933 & 0.938 & 0.466 & 0.006 \\
+ & gpt-5.4-mini & 0.661 & 0.342 & 0.341 & 0.927 & 0.939 & 0.209 & 0.000 \\
+\midrule
+Structured decision support & gpt-5.4 & 0.457 & 0.545 & 0.539 & 0.904 & 0.932 & 0.700 & 0.000 \\
+ & gpt-5.4-mini & 0.414 & 0.583 & 0.585 & 0.875 & 0.918 & 0.713 & 0.000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\noindent\footnotesize Higher ECS and higher shares of equivalent pairs indicate greater consistency; higher EVR and EDI indicate greater dissimilarity. Equivalent: the NLI model predicts entailment in both directions; contradiction: it predicts contradiction in at least one direction.
+\end{table}
