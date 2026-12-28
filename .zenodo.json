@@ -1,0 +1,32 @@
+{
+  "title": "Reproducibility package: Task-Specific Audit of Explanation Consistency in Large Language Models Using Repeated Queries",
+  "upload_type": "software",
+  "version": "1.1.2",
+  "access_right": "open",
+  "description": "<p>Benchmark, prompt templates, archived raw and parsed model outputs, analysis scripts and results of a repeated-query audit of explanation consistency in two large language models. The scripts regenerate the tables and figures of the article from the archived responses without API access. Source datasets keep their own licences; see DATA_LICENSES.md.</p>",
+  "creators": [
+    {
+      "name": "Ortiz-Garces, Iván",
+      "affiliation": "Universidad de Las Américas"
+    },
+    {
+      "name": "Vera-Cedeño, Sindy",
+      "affiliation": "Universidad de Las Américas"
+    },
+    {
+      "name": "Vinueza-Muñoz, Gabriela",
+      "affiliation": "Unidad Educativa Dr. Emilio Uzcátegui"
+    },
+    {
+      "name": "Villegas-Ch, William",
+      "affiliation": "Universidad de Las Américas"
+    }
+  ],
+  "keywords": [
+    "explanation consistency",
+    "large language models",
+    "repeated-query auditing",
+    "explainable AI",
+    "natural language inference"
+  ]
+}

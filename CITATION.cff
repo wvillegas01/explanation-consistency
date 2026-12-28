@@ -1,9 +1,23 @@
 cff-version: 1.2.0
 title: "Task-Specific Audit of Explanation Consistency in Large Language Models Using Repeated Queries"
 message: "If you use this reproducibility package, please cite the associated manuscript."
-type: dataset
-version: 1.1.0
-date-released: 2026-12-18
+authors:
+  - family-names: "Ortiz-Garces"
+    given-names: "Iván"
+    affiliation: "Universidad de Las Américas"
+  - family-names: "Vera-Cedeño"
+    given-names: "Sindy"
+    affiliation: "Universidad de Las Américas"
+  - family-names: "Vinueza-Muñoz"
+    given-names: "Gabriela"
+    affiliation: "Unidad Educativa Dr. Emilio Uzcátegui"
+  - family-names: "Villegas-Ch"
+    given-names: "William"
+    affiliation: "Universidad de Las Américas"
+type: software
+repository-code: "https://github.com/wvillegas01/explanation-consistency"
+version: 1.1.2
+date-released: 2026-12-26
 keywords:
   - explanation consistency
   - large language models

@@ -2,7 +2,7 @@
 
 Reproducibility package for the manuscript **Task-Specific Audit of Explanation Consistency in Large Language Models Using Repeated Queries** (PeerJ Computer Science, submission 142849).
 
-Release `v1.1.1` is the version used in the revised manuscript (first round of review); it supersedes `v1.1.0`, which preceded the final figures. The folders `S1_prompt_benchmark` to `S8_experimental_manifest` are the package of the original submission and are kept unchanged.
+Version `v1.1.2` is the version used in the revised manuscript (first round of review). It adds the code licence, the source licences and the updated statement on AI tools to `v1.1.1`; code, data and results are unchanged. The folders `S1_prompt_benchmark` to `S8_experimental_manifest` are the package of the original submission and are kept unchanged.
 
 ## Description
 
@@ -17,7 +17,7 @@ S1_prompt_benchmark/ ... S8_experimental_manifest/   Package of the original sub
 auditoria/                                            Working layout read by the revision scripts
   02_prompt_benchmark/final/                          Final benchmark (100 prompts)
   02_prompt_benchmark/templates/                      Task templates and shared output instruction
-  02_prompt_benchmark/candidate_pools/                Candidate pools from which prompts were sampled
+  02_prompt_benchmark/candidate_pools/                The 100 selected source cases (35, 35 and 30) before prompt construction
   03_model_outputs/raw/openai_multimodel/             1,060 raw API responses (60 pilot + 1,000 analysed), run matrices, status
   03_model_outputs/normalized/openai_multimodel/      1,000 parsed responses (final answer and explanation)
   04_metrics/metric_tables/openai_multimodel/         Case-level metrics of the original submission
@@ -88,7 +88,7 @@ unzip revision_1/datos_externos/sick/SICK.zip -d revision_1/datos_externos/sick
 
 ## Data licences
 
-Source datasets keep their own licences (see `DATA_LICENSES.md`). API keys are not included.
+The code is released under the MIT licence (see `LICENSE`). Source datasets keep their own licences (see `DATA_LICENSES.md`). API keys are not included.
 
 ## Use of artificial intelligence
 

@@ -4,9 +4,12 @@ This repository contains derived benchmark prompts, normalized model outputs, me
 
 ## Source Data Notes
 
-- **BBC text classification prompts:** derived from BBC news classification data used for research benchmarking. Original source terms should be respected when reusing the source text.
-- **OULAD structured decision-support prompts:** derived from Open University Learning Analytics Dataset-style records. Original OULAD terms and citation requirements should be respected.
-- **UltraChat / WildChat-derived open-ended reasoning prompts:** used as public conversational/instructional examples for benchmark construction. Original dataset licenses and terms should be checked before redistribution or reuse beyond scholarly verification.
+- **BBC classification prompts:** BBC News corpus (Greene and Cunningham, 2006), provided for research use; copyright of the articles remains with the BBC. Taken from the redistribution "BBC Articles Dataset with Extra Features" (https://www.kaggle.com/datasets/jacopoferretti/bbc-articles-dataset), which is published under CC0.
+- **OULAD decision-support prompts:** Open University Learning Analytics Dataset (Kuzilek et al., 2017), CC BY 4.0. The records were de-identified by the provider.
+- **UltraChat 200k prompts:** HuggingFaceH4/ultrachat_200k (Ding et al., 2023), MIT licence.
+- **WildChat-1M prompts:** allenai/WildChat-1M (Zhao et al., 2024), ODC-BY. The conversations were de-identified by the maintainers.
+
+No licence granted for the code of this repository extends to these source texts.
 
 ## Generated Outputs
 
